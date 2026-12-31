@@ -72,14 +72,14 @@ wheels = [
 
 [[package]]
 name = "htpy"
-version = "26.12.0"
+version = "26.12.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "markupsafe" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ca/67/f55ec41ab2601f067e8072b48c16345ab20dc61880c13329f7f409c7af1f/htpy-26.12.0.tar.gz", hash = "sha256:6a92e8d488d2388ceb4b6e7436c5e1b76e827662e7e5842a081762e498203bae", size = 293683, upload-time = "2026-12-13T20:31:25.973Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6a/92/bf386c8b8178e9cd567ab1f2f9fea860c3f513de5880adf3dde137816f3a/htpy-26.12.1.tar.gz", hash = "sha256:2c86ca54106abc98e6d4f26ce27d9db88db6599cf55dec8bf70d1213720b5af1", size = 297718, upload-time = "2026-12-27T13:44:21.165Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/79/9e/e90ac98cb7e4684d4b1231407abdd3d09e58c8522d4f80340fdcd71733f4/htpy-26.12.0-py3-none-any.whl", hash = "sha256:a56b24d27a2920c0009faba4511de68e96ee60a1133f697c00d7c0edbcfede96", size = 21446, upload-time = "2026-12-13T20:31:24.938Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/b4/a641592f5cd43942ed42bac31486805b2234325452130a4200c4928df76e/htpy-26.12.1-py3-none-any.whl", hash = "sha256:1d9ee7d6ef1fa416801d17383a82a609f1865f07f7fc1ab89bc9868b288f2061", size = 23587, upload-time = "2026-12-27T13:44:19.814Z" },
 ]
 
 [[package]]
